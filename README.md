@@ -1,1 +1,2 @@
-# La-pol-tica-portuaria
+# La-política-portuaria
+El enlace del tráfico interior con las líneas de navegación internas y externas se realiza por intermedio de los puertos. Hemos expresado que hacia 1900 no solamente Buenos Aires y La Plata ofrecían instalaciones propias y de vinculación adecuadas para el cumplimiento de su función. También los ofrecía Bahía Blanca, puerto privado, ya que sus instalaciones formaban parte integrante, de acuerdo a lo que establecía la ley 3344, de las del ferrocarril Sud; y Rosario, que disponía de muy modestos recursos destinados al embarque. 
